@@ -1,0 +1,813 @@
+{
+  "format": "compagnon-jdr-scenario-v1",
+  "config": {
+    "version": 1,
+    "title": "Ce que les flammes taisent — Horreur (2 h 30)",
+    "universe": "lan-raylon",
+    "universeName": "Lan’Raylon",
+    "pitch": "Vous êtes accueillis à Lum’inna, un village qui protège la lumière et les connaissances de Lan’Raylon. Ce soir se tient une veillée d’échange des savoirs, ouverte exceptionnellement aux voyageurs et membres d’autres tribus. Orin’Lox, alchimiste et inventeur, vous a réunis pour l’aider à préparer cette rencontre près de la Tour des Lumières. Vous avez déjà passé une partie de la journée à vous entraider et il vous a invités à partager un repas. Les lanternes brûlent, les conversations vont bon train. La nuit est calme. Pour l’instant.",
+    "rules": {
+      "stats": [
+        "Force",
+        "Agilité",
+        "Endurance",
+        "Intelligence",
+        "Capacité sensorielle"
+      ],
+      "dice": [
+        6,
+        8,
+        10,
+        12,
+        20
+      ],
+      "mode": "ladder",
+      "fixedDie": 20,
+      "min": 0,
+      "max": 20,
+      "modifier": 1,
+      "partialAt": 4,
+      "successAt": 9,
+      "labels": [
+        "Échec avec conséquence",
+        "Réussite avec complication",
+        "Réussite franche"
+      ],
+      "hpLabel": "PV",
+      "defaultHp": 10,
+      "notes": "Décris ce que ton personnage entreprend. Si une action est incertaine et comporte un risque, le MJ choisit la caractéristique et le dé. Une action évidente ne nécessite pas de jet. Un avantage réel ou une aide crédible fait monter d’un cran ; un désavantage fait descendre. Ils ne se cumulent pas et peuvent s’annuler. Une confrontation utilise les mêmes règles.",
+      "reaction": [
+        "Fuit ou se défend",
+        "Méfiante",
+        "Curieuse",
+        "Tolérante ou coopérative"
+      ]
+    },
+    "characters": [
+      {
+        "id": "elya",
+        "name": "Elya’Venn",
+        "role": "Veilleuse des lumières",
+        "faction": "Lum’inna",
+        "age": 22,
+        "job": "Apprentie gardienne de la lumière",
+        "symbol": "☀",
+        "color": "#e4bc75",
+        "personality": "Attentive, curieuse, obstinée ; rassure les autres en gardant son calme.",
+        "don": "Percevoir et manipuler la lumière présente, pour éclairer un passage ou rendre visible un détail dissimulé.",
+        "limits": "Redoute l’obscurité totale ; sans source lumineuse, elle ne peut pas produire d’éclairage.",
+        "talents": "Observation ; connaissance des lieux et des usages de Lum’inna.",
+        "inventory": "Petite lampe à huile\nMiroir de métal poli",
+        "reason": "Elle prépare les illuminations et veut prouver qu’on peut lui confier davantage de responsabilités.",
+        "quote": "Attendez. Cette ombre ne devrait pas être là.",
+        "values": [
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "daren",
+        "name": "Daren’Zaal",
+        "role": "Gravimancien",
+        "faction": "Xal’or",
+        "age": 29,
+        "job": "Artisan bâtisseur",
+        "symbol": "◆",
+        "color": "#dc9979",
+        "personality": "Volontaire, débrouillard, rassurant ; préfère agir plutôt que discourir.",
+        "don": "Modifier temporairement le poids d’un objet inanimé qu’il touche, en l’allégeant ou en l’alourdissant.",
+        "limits": "Un seul objet, pas de lévitation ni d’action sur les êtres vivants. Le poids revient à la normale quand il cesse de se concentrer.",
+        "talents": "Débrouillardise ; connaissance des constructions.",
+        "inventory": "Corde\nPetit levier de bois",
+        "reason": "Il est venu proposer son aide pour les réparations de la Tour des Lumières.",
+        "quote": "Laissez-moi porter ça.",
+        "values": [
+          4,
+          1,
+          3,
+          2,
+          5
+        ]
+      },
+      {
+        "id": "neris",
+        "name": "Neris’Vaal",
+        "role": "Veilleuse des rêves",
+        "faction": "Sans affiliation tribale",
+        "age": 26,
+        "job": "Vagabonde des rêves",
+        "symbol": "☾",
+        "color": "#c4b2dc",
+        "personality": "Empathique, intuitive, réservée ; prête attention à ce que les autres taisent.",
+        "don": "Entrer brièvement dans les rêves d’une personne endormie et tenter de les apaiser ; elle ne retire que des impressions fragmentaires.",
+        "limits": "Les cauchemars la troublent durablement ; son don nécessite une personne endormie et un accès paisible. Aucun rêve n’est une vérité infaillible.",
+        "talents": "Écoute ; interprétation de symboles et de récits.",
+        "inventory": "Carnet de rêves\nCouverture de voyage",
+        "reason": "Elle voyage de village en village et a accepté l’hospitalité des Lum’inna pour la méditation et les rêves.",
+        "quote": "Ce n’est peut-être qu’un rêve.",
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "soren",
+        "name": "Soren’Shan",
+        "role": "Marcheur d’ombre",
+        "faction": "Ombro’shans",
+        "age": 34,
+        "job": "Messager et éclaireur",
+        "symbol": "◈",
+        "color": "#a7bac7",
+        "personality": "Discret, audacieux, observateur ; préfère découvrir par lui-même.",
+        "don": "Devenir invisible lorsqu’il se trouve dans une ombre, y compris les vêtements et les objets qu’il porte.",
+        "limits": "Revisible en lumière directe ; reste audible et tangible. Ne traverse pas les murs et ne rend pas les autres invisibles.",
+        "talents": "Discrétion ; exploration.",
+        "inventory": "Manteau sombre\nCordelette\nSac de voyage",
+        "reason": "Il accompagne les visiteurs et apporte des messages à Lum’inna.",
+        "quote": "Restez ici. Je vais voir ce qui se cache là-bas.",
+        "values": [
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "id": "kael",
+        "name": "Kael’Ronn",
+        "role": "Guetteur des profondeurs",
+        "faction": "Sans affiliation tribale",
+        "age": 31,
+        "job": "Éclaireur",
+        "symbol": "◎",
+        "color": "#a6c4a0",
+        "personality": "Prudent, discret, loyal ; préfère anticiper les dangers.",
+        "don": "Ressentir les vibrations transmises par la terre et repérer un mouvement ou une présence proche lorsque le sol transmet son déplacement.",
+        "limits": "Un sol instable ou de fortes vibrations brouillent ses perceptions. Une présence immobile ou sans contact avec le sol peut lui échapper.",
+        "talents": "Pistage ; orientation et déplacement discret.",
+        "inventory": "Corde\nCraie pour marquer le chemin",
+        "reason": "Il a guidé les voyageurs jusqu’au village et y passe la nuit.",
+        "quote": "Ne bougez plus. Je sens quelque chose sous nos pieds.",
+        "values": [
+          2,
+          3,
+          4,
+          1,
+          5
+        ]
+      }
+    ],
+    "freeCharacter": true,
+    "maxPlayers": 3,
+    "gm": {
+      "secret": "V2 HORRIFIQUE — 25 décembre 2026 — séance découverte, trois joueurs conseillés, cinq prétirés au choix, 150 minutes maximum, épilogue inclus. Validations : 20 réponses de Nicolas et durée stricte de 2 h 30. Nouvelle intrigue locale, pas de modification des règles ou du canon des espèces.\n\nVÉRITÉS MJ — CE QUI EST ÉTABLI\n• Le Zhar’ven (Éclipsodus, neutre) est un grand reptile qui absorbe la lumière ambiante, mais n'éteint pas les flammes. Il demeure coincé près des anciennes galeries par l'éboulement côté falaises. Il peut mordre s'il est acculé ; lui laisser une voie de retrait peut suffire.\n• Le Vharel’kin (Voileur, neutre) perturbe les perceptions : sons, directions, visages, formes, sensations incohérentes à proximité. Aucun souvenir n'est effacé, aucun choix de PJ n'est imposé. L'effet s'atténue hors de sa zone. La peur des habitants peut aggraver la situation.\n• Orin’Lox est vivant et réfugié dans une alcôve après avoir surpris le Zhar’ven. Le Tal’Kaar, gardien de la chambre, reste facultatif. EcoEvolve est une ancienne organisation de recherche et ses vestiges sont cohérents avec l'univers ; ne pas révéler toute son histoire.\n\nPROPOSITIONS POUR CETTE AVENTURE, NON CANON GÉNÉRAL\n• Les travaux ont rouvert une trappe et un couloir vers une chambre ancienne. Quelques jours auparavant, Nara’Bel a constaté une anomalie lumineuse, Orin’Lox a signalé un bruit régulier et Lira’Nel a repéré le passage condamné. Elan’Ray a préféré attendre la fin de la veillée avant d'alerter le village ; il ne connaissait pas l'ampleur du risque. Les PNJ peuvent reconnaître cette dissimulation ou se rejeter la faute. Il n'y a pas de complot tribal établi.\n• Un veilleur adulte de la lisière meurt avant d'être retrouvé pendant la veillée. Son corps est réellement là ; son état est inquiétant, sa cause de mort n'est pas établie. Ne jamais présenter le Zhar’ven, le Vharel’kin, un habitant ou un nouveau monstre comme coupable certain. Un témoin vivant paraît avoir des mouvements anormaux : la panique, les perceptions et la peur de son entourage suffisent, sans possession confirmée.\n• Dans la forêt, des pas et des griffes semblent s'ajuster aux arrêts du groupe. Les joueurs peuvent suivre une trace, constater que les pas ne coïncident pas, se dissimuler ou se retirer. Une impression de traque intelligente n'est pas une nouvelle capacité canonique : une part peut venir du prédateur, une part du voile, une part demeure inexpliquée.\n• Dans les vestiges, une installation encore active émet des signaux intermittents. Les travaux, son activité et les manifestations coïncident, mais le MJ ne sait pas si cette installation les provoque ou les amplifie. Une forme entrevue derrière l'appareil pourrait être une sensation trompeuse, un être vivant ou autre chose. Ne pas décider quelle hypothèse est la bonne. Aucun nouveau nom d'espèce, réseau, portail, technologie définie ou lien avec un projet précis d'EcoEvolve n'est établi.\n• Le panneau lumineux montre un tracé abstrait et des points. Un motif ressemble à une annotation du plan de Lum’inna ; rien ne prouve qu'il indique des lieux, des installations, des êtres vivants ou un événement. Des points apparaissent ailleurs, toujours plus nombreux. L'angoisse vient du doute sur l'échelle du phénomène, pas d'une explication.\n• Le sauvetage et la sécurité locale ont de véritables issues : ouvrir un passage aux créatures, extraire Orin’Lox, fermer/isoler les accès ou éloigner les habitants. Les joueurs n'ont pas à comprendre ni détruire le dispositif pour réussir. Si la menace n'est pas résolue, l'évacuation et la protection des habitants demeurent des résultats légitimes.\n\nCONDUITE TEMPORELLE — non négociable\n00–10 accueil ; 10–30 veillée ; 30–50 incident ; 50–75 forêt ; 75–110 galeries ; 110–135 chambre ; 135–145 marge / retour ; 145–150 épilogue. Lancer un chrono réel. À chaque heure limite, livrer l'indice indispensable si nécessaire par une voie crédible et demander un choix, puis changer de stade. Si l'équipe a déjà compris, avancer sans inventer des obstacles. Ne pas infliger de pénalité pour une question de débutant ou une pause réelle. Une adversité de fiction ne doit jamais obliger un joueur à faire peur à un autre.\nÀ 135 min, une dernière tentative déterminante au plus ; 145 min, résoudre l'action en cours et lancer l'épilogue même si l'aventure n'est pas entièrement résolue. 150 min : fin.\nLes réactions et les blessures sont fictionnelles. En cas de risque, appliquer les dés habituels (1–3 échec avec conséquence ; 4–8 réussite avec complication ; 9+ réussite franche), avantage réel = un cran, désavantage = un cran, ni cumul ni jet si évident. PV initiaux 10 ; blessures éventuelles à apprécier en cohérence avec la fiction (exemples non obligatoires : –1 PV pour une éraflure douloureuse, –2 PV pour une chute ou un choc sérieux). Pas de jauge de peur, de combat dédié, de mort imposée ou de jet destiné seulement à découvrir un indice indispensable.\nSécurité des joueurs : confirmer limites d'horreur avant de jouer (mort, mutilation, comportements corporels, enfermement), une pause ou un fondu au noir si nécessaire. Décrire ce qu'un PJ perçoit avec « il te semble », jamais ce qu'il pense ou fait. Les indices personnels sont facultatifs, le MJ choisit manuellement un seul destinataire ; ne jamais envoyer une carte privée au groupe. Une perception n'est pas une vérité ni un ordre.",
+      "opening": "",
+      "scenes": [
+        {
+          "title": "Accueil – choisir et incarner",
+          "time": "00–10 min · limite 10",
+          "body": "OBJECTIF : commencer à jouer avant la minute 10.\n\n00–02 — Expliquer : « Vous incarnez un personnage ; dites-moi ce qu'il tente. Si le résultat est évident, cela arrive. Si c'est incertain et risqué, je vous indique le dé. » Expliquer la possibilité de pause, de passer hors champ les descriptions macabres ou de changer le ton. Ne pas s'attarder en monologue.\n02–07 — Trois joueurs choisissent librement parmi Elya’Venn, Daren’Zaal, Neris’Vaal, Soren’Shan et Kael’Ronn. Les deux autres n'ont pas de rôle obligatoire. Une fiche libre reste possible si déjà préparée. Chaque joueur donne son nom, son don et le service rendu à Orin’Lox. Demander à chacun comment un autre personnage l'a aidé. Ne rien imposer dans leur passé.\n07–10 — Lire le pitch (dans Résumé / Introduction), envoyer la carte « Lum’inna » et, si utile, « La Tour des Lumières ». Faites-leur choisir une place à table, un interlocuteur ou une petite action lors de la veillée.\nÀ 10 MIN : passer à la veillée. Aucun premier jet imposé."
+        },
+        {
+          "title": "Acte I – La dernière veillée",
+          "time": "10–30 min · limite 30",
+          "body": "À LIRE À 10 MIN\n« La lumière de dizaines de petites lampes joue sur les murs de bois et de roseaux. Une odeur de repas chaud se mêle à celle de l'huile des lanternes. Les conversations se croisent, des rires éclatent. Au loin, la Tour des Lumières renvoie les reflets des flammes. C'est l'une de ces soirées où l'on pourrait oublier que la nuit tombe dehors. »\n\n10–20 — Laisser chacun interagir une fois avec un habitant. Elya peut examiner les lanternes ; Daren peut observer une fixation ; Neris peut discuter avec quelqu'un d'inquiet ; Soren peut s'informer ; Kael peut comparer les itinéraires. Tout autre choix cohérent fonctionne. Un test simple seulement si réellement incertain (par exemple convaincre un témoin réticent). L'ambiance reste humaine et accueillante.\n20–25 — Nara’Bel s'interrompt lorsqu'on parle des préparatifs de la tour. Elan’Ray dit : « Ce n'est pas le moment. Nous en reparlerons demain. » Lira’Nel remarque qu'un veilleur n'est pas rentré de la lisière. Aucun soupçon certain.\n25–29 — Un bruit sec, puis deux petits clics parfaitement espacés proviennent de la direction de la tour. Un seul habitant réagit comme s'il les reconnaissait. Le repas continue. Laisser un silence de deux à quatre secondes au moment approprié, sans imposer de réaction.\nÀ 29 MIN — Elan’Ray se tourne vers Nara’Bel, fronçant les sourcils : « Pardon… qui êtes-vous ? » Il la connaît pourtant. Nara’Bel l'appelle par son prénom, reste très mal à l'aise.\nÀ 30 MIN : interrompre la veillée avec l'acte suivant, même si les conversations ne sont pas terminées.\n\nOPTION À COUPER : une courte demande de service d'un habitant. Ne pas ajouter de puzzle avant le basculement."
+        },
+        {
+          "title": "Acte II – Quelque chose ne va pas",
+          "time": "30–50 min · limite 50",
+          "body": "À LIRE — BASCULEMENT\n« La lumière de la lanterne la plus proche semble se replier sur elle-même. La mèche brûle toujours. Pourtant, le sol autour d'elle devient noir. Une autre lumière disparaît, puis une autre, comme si quelque chose traversait la place. Un cri éclate. Quand la lumière revient, personne ne montre du doigt le même endroit. »\n\n30–36 — Demander une réaction libre à chaque PJ. Envoyer « La flamme qui brûle sans éclairer ». Observer la mèche après le passage révèle qu'elle brûle normalement, sans jet. Un habitant vivant, accroupi contre un mur, tremble et cherche à se relever. Ses membres semblent adopter une posture anormale. Il affirme ne pas avoir bougé ainsi ; sa peur est réelle, le reste demeure incertain. Laisser le groupe l'aider, s'écarter ou interroger un témoin.\n36–42 — À LIRE (adapter aux limites convenues) : « Au bord de la place, derrière une clôture basse, repose le veilleur que Lira’Nel attendait. Son corps est immobile. Ses vêtements sont déchirés, son bras est dans une position impossible. L'ampleur de ses blessures ne laisse aucun doute : il est mort. Mais personne ne sait ce qui s'est passé. » Version hors champ : un habitant annonce le décès ; le groupe ne voit que la lampe renversée. Si les PJ examinent les lieux, ils constatent des traces de piétinement et des empreintes reptiliennes qui partent vers la tour. Rien ne relie de façon certaine la mort aux empreintes. Ne pas fournir une fausse certitude médicale.\n42–47 — Un villageois accuse un aide de chantier d'avoir rouvert la galerie. Un autre affirme l'avoir vu près du veilleur, mais un témoin le contredit. Elan’Ray admet enfin : les phénomènes ont commencé après les travaux ; il a attendu pour prévenir le village. Nara’Bel remet son cristal de savoir et confirme qu'Orin’Lox est retourné à la tour avant l'incident. Lira’Nel montre le plan du passage vers la falaise. Transmettre ces trois informations sans jet. Un test n'est utile que pour calmer la foule, protéger la personne accusée ou gagner du temps.\n47–50 — Une zone noire glisse près des maisons. Bruit régulier dans la direction de la lisière. Elan’Ray rassemble les habitants et demande aux PJ s'ils peuvent suivre la piste d'Orin’Lox. Le groupe choisit : partir vers la lisière, gagner directement la tour, aider puis partir ou déléguer une partie de la protection. Les conséquences suivent leur choix sans punition arbitraire.\nÀ 50 MIN : utiliser la première voie choisie, basculer au stade forêt / accès. Si une dispute se prolonge, Nara’Bel apporte la lampe et le cristal, Lira’Nel donne le plan. Laisser les PNJ prendre en charge les tâches de village que les PJ ne souhaitent pas faire.\n\nESSENTIEL : feu non éteint ; témoignages contradictoires ; Orin’Lox absent ; deux accès à la galerie. Tout le reste est facultatif."
+        },
+        {
+          "title": "Acte III – Ce qui rôde",
+          "time": "50–75 min · limite 75",
+          "body": "ENTRÉE : la piste mène de la lisière à la galerie des falaises. Si les PJ préfèrent aller par la tour, ils suivent la même anomalie dans les vestiges proches de la trappe ; comprimer la traversée de forêt en une observation depuis l'accès. Pas de détour imposé.\n\nÀ LIRE (lisière)\n« Le village est encore visible derrière vous. Devant, la forêt se referme. La terre est humide, les feuilles collent sous vos semelles. Une petite lanterne est posée au pied d'un arbre. Sa flamme éclaire juste assez le sentier pour vous donner envie d'avancer. Puis, à votre droite, une branche craque. Un pas. Un autre. Le bruit s'arrête presque en même temps que vous. »\nEnvoyer « La forêt nocturne » uniquement si le groupe la découvre ; sinon « La Tour des Lumières ».\n\n50–60 — Deux faits matériels accessibles à toute personne qui observe : les empreintes reptiliennes et l'obscurité ont une trajectoire commune ; à côté, des bruits semblent provenir du mauvais côté du sentier. Les joueurs n'ont pas à connaître les espèces pour comprendre qu'il peut y avoir deux phénomènes. S'ils veulent tester la traque, proposer de s'arrêter, se dissimuler, lancer un objet au loin, comparer les directions ou reculer. Une action prudente réduit la prise de risque ; aucune créature ne lit les pensées.\n60–65 — Donner au maximum une première vision privée à un ou deux PJ si la situation le permet. Choisir les cartes correspondant à leur personnage et leur envoyer séparément. Ne rien annoncer au groupe sur le contenu. Faire le même silence que précédemment, puis un clic régulier distinct du bruit vivant.\n65–70 — La zone noire balaie une souche ou un mur : la flamme ne s'éteint pas. Le Zhar’ven peut être aperçu brièvement si un PJ observe à distance ; ne pas le présenter comme malveillant. Reculer, contourner, ouvrir un trajet ou se cacher fonctionnent. S'il est surpris ou acculé, une tentative risquée se résout par les règles générales. Une éraflure ou une chute peut blesser, jamais une attaque automatique.\n70–75 — À l'issue des falaises, des blocs condamnent la sortie, avec une fissure encore accessible à une personne prudente. Un outil d'Orin’Lox repose près du passage. Par la tour, un croquis de chantier et le même motif permettent de retrouver la trappe et son accès. Donner l'indice du blocage et le lien avec Orin’Lox sans jet.\nÀ 75 MIN : demander par où et comment entrer. Une progression simple et sûre passe automatiquement ; un jet peut seulement déterminer le coût, le bruit ou la sécurité de l'approche.\n\nOPTION À COUPER AVANT 70 : apercevoir le Skir’nim près de la fissure ou le Kyrran’voss à l'écoute d'un son. Aucun des deux ne détient un indice indispensable."
+        },
+        {
+          "title": "Acte IV – Sous la surface",
+          "time": "75–110 min · limite 110",
+          "body": "À LIRE\n« La roche est froide. Le passage se resserre jusqu'à ce que le monde derrière vous ne soit plus qu'une ouverture sombre. L'air a une odeur d'huile ancienne et de pierre mouillée. Sous vos pieds, un faible claquement revient à intervalles réguliers. Puis quelque chose gratte la paroi, un peu plus loin. Quand vous cessez de parler, le claquement continue. »\n\n75–85 — Laisser les PJ choisir comment sécuriser leur avancée : une corde, des marques, un contact verbal, de la lumière hors de la zone noire, de la discrétion. Envoyer « La galerie obstruée » si utile. Le dispositif de sécurité proposé par un joueur fonctionne selon la fiction ; ne pas rendre un don obligatoire. Daren peut alléger un bloc touché, Elya orienter une lumière présente, Kael tester un mouvement transmis par le sol, Soren observer depuis l'ombre, Neris rassurer et écouter ; son don de rêves requiert une personne endormie. Tous ont des solutions ordinaires.\n85–95 — Au croisement, des sons semblent venir de directions incompatibles. Le carnet d'Orin’Lox est posé à côté d'un outil ; il distingue deux anomalies. Envoyer au groupe « Le carnet d'Orin’Lox ». Utiliser deux cartes privées contrastées si les PJ se trouvent ensemble (une direction opposée à l'autre). Leur faire comparer ou garder leurs informations. Une perception trompeuse est temporaire ; aucun souvenir n'est modifié. Un repère matériel confirme une route.\n95–105 — À LIRE : « Dans une alcôve, un homme est assis contre la paroi, les genoux serrés contre lui. C'est Orin’Lox. Il respire. Il redresse la tête et vous regarde l'un après l'autre, comme s'il cherchait à vérifier que vous étiez bien là. Pendant quelques secondes, il ne dit rien. Puis : “Ne me faites pas repasser devant cette chose.” »\nOrin’Lox est conscient, vivant et réellement lui-même. Il tremble, décrit des sons qui ne correspondaient pas aux gestes, ne parvient pas à donner de description fiable de la forme derrière l'installation. Il ne faut pas le considérer automatiquement comme un ennemi. Un PJ peut lui parler, donner de l'eau, proposer une sortie, lui demander ce qu'il a vu ou le laisser reprendre ses forces. Il peut marcher avec un soutien. L'évacuer par la fissure, la trappe, ou dégager l'issue : plusieurs choix légitimes. Si la créature est proche, éloigner le groupe ou lui libérer une trajectoire. Le risque porte sur les déplacements, une blessure ou le temps perdu, pas sur un choix forcé.\n105–110 — Orin’Lox montre un décrochement qui mène à l'ancienne chambre. Un clic artificiel traverse la roche. Une faible lueur devient visible derrière la paroi. Envoyer « L'accès aux vestiges ». Si le groupe ne souhaite pas entrer, il peut examiner rapidement depuis le seuil, secourir Orin’Lox, ou se retirer ; le dernier indice pourra venir d'une trace enregistrée par Orin’Lox et récupérée par Nara’Bel. \nÀ 110 MIN : déplacer l'attention vers le choix de résolution, avec ou sans visite complète de la chambre. Ne pas forcer un nouvel obstacle.\n\nOPTION : Tal’Kaar s'il reste du temps et si la réaction de la créature s'y prête. Ses dispositifs peuvent sécuriser un accès, mais sa coopération n'est pas requise. Supprimer toute rencontre supplémentaire si le chrono est serré."
+        },
+        {
+          "title": "Acte V – L’incompréhensible",
+          "time": "110–135 min · limite 135",
+          "body": "À LIRE (seuil de la chambre)\n« Au-delà de la pierre, le sol change. Des plaques de métal sont enchâssées sous la poussière. Des câbles noirs disparaissent dans les murs, des racines s'enroulent autour d'une structure ancienne. Au centre, un filament rouge pulse à intervalles réguliers. Un clic. Puis un autre. La chose est encore en fonctionnement. »\nEnvoyer « La chambre ancienne » (illustration créée pour cette scène).\n\n110–118 — Ne pas expliquer la fonction de l'appareil. Le laisser observer. Un point pâle apparaît à la surface d'un panneau. Dans l'interstice derrière l'installation, un mouvement semble se produire alors que les joueurs sont immobiles. Si quelqu'un s'approche, une vibration parcourt le métal. Le mouvement peut être perceptuel ou physique ; ne pas faire apparaître un monstre défini ni imposer d'affrontement. Répondre aux actions cohérentes selon ce qui est matériellement visible.\n118–122 — Une correspondance de forme fait penser à un motif du plan de Lum’inna. Le panneau affiche plusieurs points, aucun mot ni explication. Une série s'allume, s'arrête, puis recommence plus loin. Orin’Lox murmure : « Quand je suis revenu, je pensais l'avoir entendu s'arrêter. » Si le groupe a accès au panneau, il constate ce fait, peut reproduire le motif, le photographier dans sa fiction si matériel cohérent, ou noter son apparence. Ne révéler l'image complète des points qu'en épilogue ; elle représente ce qu'ils ont vu au moment où le signal s'est étendu. Si le groupe n'est pas entré, Nara’Bel pourra confronter une trace du premier essai conservée au cristal avec le croquis retrouvé. Cet indice est une fenêtre, pas une explication.\n122–130 — CHOIX MORAL ET PRATIQUE. Orin’Lox a besoin d'aide. Le Zhar’ven cherche une issue ; le Vharel’kin reste proche de la chambre. Les joueurs peuvent secourir l'inventeur, dégager la sortie, isoler la zone, éloigner les habitants, observer/cesser de manipuler, ou combiner leurs initiatives. Toute action évidente est acquise, un seul jet si le résultat est incertain et dangereux. Si quelqu'un agit seul, rappeler qu'une aide crédible donne un cran supplémentaire. Laisser la décision au groupe : abandonner l'installation n'est pas un échec.\n130–135 — Une dernière conséquence cohérente : bloc qui se déplace, bruit qui attire l'attention d'une créature, délai, ou besoin de protéger Orin’Lox. Une réussite réduit la menace locale. Une complication peut imposer de laisser du matériel ou de changer de chemin. Un échec est une nouvelle situation à gérer, sans supprimer les acquis.\nÀ 135 MIN : appliquer les conséquences déjà déterminées. Si nécessaire une seule tentative de sortie pendant la marge. Ne pas ouvrir un nouveau combat, une nouvelle énigme ou une seconde zone."
+        },
+        {
+          "title": "Retour – marge et conséquence",
+          "time": "135–145 min · limite 145",
+          "body": "Cette tranche de 10 minutes est une marge intégrée aux 2 h 30. Si l'équipe a déjà terminé, employer seulement le temps utile à conclure : retour, soins, état des habitants et brève réaction d'Orin’Lox. Aucun événement supplémentaire obligatoire.\n\nSI LA SORTIE EST EN COURS : autoriser une dernière action déterminante, résoudre clairement ses conséquences, puis revenir à la sécurité atteinte. Aucun enchaînement de tests. Si les PJ ont libéré la voie et laissé les créatures s'éloigner, les lanternes éclairent de nouveau. Si seul un phénomène est écarté, une partie de la confusion demeure. Si la zone reste dangereuse, Elan’Ray regroupe les habitants hors d'influence. Une évacuation réussie mérite une conclusion de réussite partielle.\n\nSI LA POSE D'INDICE A ÉTÉ MANQUÉE : au retour, Nara’Bel confronte une trace de l'essai qu'Orin’Lox lui a montrée avant de repartir avec le plan ou le carnet. Elle n'en interprète que la forme proche du symbole de Lum’inna, pas une localisation certaine. Si aucun objet n'a été récupéré, elle dispose toujours de sa propre trace initiale. La famille de points est visible uniquement dans la coda, comme représentation de la trace ; le MJ ne fabrique pas une découverte que les personnages n'ont pas faite.\n\nÀ 145 MIN : fin de toute action risquée. Passer à l'épilogue, quel que soit le résultat. Si une pause de sécurité a pris du temps, condenser le récit, ne pas infliger de conséquence fictive liée à la pause."
+        },
+        {
+          "title": "Acte VI – Les flammes se souviennent",
+          "time": "145–150 min · FIN 150",
+          "body": "145–147 — Raconter la conséquence des choix, sans contredire le résultat réel : succès local (lumière revenue, habitants plus calmes), réussite partielle (lieu sûr, menace isolée/provisoire), ou retrait (habitants protégés dans ce qui a pu être accompli). Si Orin’Lox a été secouru, il ne donne pas d'explication supplémentaire. S'il reste dans les galeries, ne pas inventer son sauvetage : sa situation demeure non résolue.\n\n147–149 — Faire circuler l'image « Les autres points » à tous les joueurs uniquement à ce moment. Présenter comme une remémoration de leur observation du panneau ou comme la trace initiale conservée par Nara’Bel ; si la trace n'a pas été examinée, elle la montre maintenant. Aucun point ne porte un nom.\n\nÀ LIRE — ÉPILOGUE (adapter la première phrase au résultat)\n« Dans un endroit enfin éclairé, vous regardez la trace du mécanisme. Parmi les lignes, une forme vous rappelle le motif du plan de Lum’inna. Un petit point y brille. Puis votre regard se perd ailleurs dans le tracé. Il y en a d'autres. Des dizaines. Certains apparaissent encore plus loin, là où le dessin lui-même se perd dans le noir. »\nFaire un court silence.\n« Personne ne sait ce que ces points représentent. Ce que vous avez vécu ici n'est peut-être qu'une infime partie de quelque chose qui vous dépasse. »\nLe MJ ne confirme ni réseau, ni lieux, ni créatures, ni nature du dispositif. Fin sur l'image, pas sur un exposé sur EcoEvolve.\n\n149–150 — Une courte phrase sur ce que chaque personnage retient ou un debrief de table : « Est-ce que tout le monde va bien ? Qu'est-ce qui vous a marqué ? » Les joueurs peuvent passer. À 150 minutes exactement, arrêter la séance. Si le débrief demande plus de temps, proposer de discuter après la partie hors du créneau narratif, jamais le rendre obligatoire."
+        }
+      ],
+      "clues": [
+        {
+          "id": "welcome",
+          "stages": [
+            0,
+            1
+          ],
+          "axis": "Commun",
+          "title": "Lum’inna, le village des lumières",
+          "kind": "Lieu",
+          "body": "Les huttes de bois et de roseaux entourent la place éclairée. Vous avez déjà aidé Orin’Lox durant la journée.",
+          "asset": "village"
+        },
+        {
+          "id": "tour",
+          "stages": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "axis": "Commun",
+          "title": "La Tour des Lumières",
+          "kind": "Lieu",
+          "body": "La tour réfracte les lumières. Orin’Lox a travaillé près de ses accès avant la veillée.",
+          "asset": "tour"
+        },
+        {
+          "id": "retenue",
+          "stages": [
+            1,
+            2
+          ],
+          "axis": "Village",
+          "title": "Une conversation interrompue",
+          "kind": "Témoignage",
+          "body": "Elan’Ray interrompt Nara’Bel lorsqu’elle évoque les travaux : « Nous en reparlerons demain. » Lira’Nel attend toujours le veilleur de la lisière.",
+          "asset": null
+        },
+        {
+          "id": "clics",
+          "stages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "axis": "Commun",
+          "title": "Un bruit régulier",
+          "kind": "Perception",
+          "body": "Un clic sec, puis deux petits clics espacés. Ce bruit a une régularité presque mécanique. Sa provenance n’est pas certaine.",
+          "asset": null
+        },
+        {
+          "id": "flamme",
+          "stages": [
+            2,
+            3
+          ],
+          "axis": "Commun",
+          "title": "Une flamme qui brûle sans éclairer",
+          "kind": "Observation",
+          "body": "Une nappe noire se déplace. La mèche reste allumée et éclaire normalement quand la nappe s’éloigne.",
+          "asset": "flamme"
+        },
+        {
+          "id": "temoins",
+          "stages": [
+            2,
+            4
+          ],
+          "axis": "Village",
+          "title": "Les témoins se contredisent",
+          "kind": "Témoignage",
+          "body": "Elan’Ray affirme avoir vu un inconnu à la place de Nara’Bel ; deux voisins placent le même cri dans des directions différentes.",
+          "asset": null
+        },
+        {
+          "id": "veilleur",
+          "stages": [
+            2
+          ],
+          "axis": "Village",
+          "title": "Le veilleur de la lisière",
+          "kind": "Observation",
+          "body": "Le veilleur est mort derrière une clôture. Son corps est blessé ; la cause du décès ne peut pas être établie à partir de ce que vous voyez.",
+          "asset": null
+        },
+        {
+          "id": "accusation",
+          "stages": [
+            2
+          ],
+          "axis": "Village",
+          "title": "Le soupçon",
+          "kind": "Témoignage",
+          "body": "Un habitant accuse un aide du chantier. Un autre affirme avoir vu celui-ci près du veilleur ; un troisième le contredit. Rien ne prouve sa culpabilité.",
+          "asset": null
+        },
+        {
+          "id": "aveu",
+          "stages": [
+            2
+          ],
+          "axis": "Village",
+          "title": "L’aveu d’Elan’Ray",
+          "kind": "Témoignage",
+          "body": "Les phénomènes avaient commencé après la réouverture de la trappe. Elan’Ray a souhaité attendre la fin de la veillée avant d’en parler.",
+          "asset": null
+        },
+        {
+          "id": "orin-absent",
+          "stages": [
+            2,
+            3
+          ],
+          "axis": "Commun",
+          "title": "Orin’Lox manque à l’appel",
+          "kind": "Personnage",
+          "body": "Il est retourné à la tour avant l’incident pour examiner les anomalies. Il n’est pas revenu.",
+          "asset": null
+        },
+        {
+          "id": "cristal",
+          "stages": [
+            2,
+            3,
+            6
+          ],
+          "axis": "Village",
+          "title": "Le cristal de Nara’Bel",
+          "kind": "Indice",
+          "body": "Une trace des préparatifs montre un symbole d’accès inférieur et les travaux autour d’une ancienne trappe. Nara’Bel conserve aussi une impression fragmentaire d’un appareil aperçu lors des premiers essais.",
+          "asset": null
+        },
+        {
+          "id": "plan",
+          "stages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "axis": "Vestiges",
+          "title": "Le plan du passage",
+          "kind": "Document",
+          "body": "L’ancienne galerie sous la tour rejoint les falaises. Le plan signale une issue obstruée et un accès inférieur par la trappe.",
+          "asset": null
+        },
+        {
+          "id": "foret",
+          "stages": [
+            3
+          ],
+          "axis": "Piste",
+          "title": "La forêt nocturne",
+          "kind": "Lieu",
+          "body": "Le sentier humide s’enfonce entre les arbres. Une lanterne projette quelques reflets sur le sol, mais sa lumière n’atteint pas les troncs les plus éloignés.",
+          "asset": "m_6cd289c3eb06c7a1eae135bd212c6dbd"
+        },
+        {
+          "id": "empreintes",
+          "stages": [
+            2,
+            3,
+            4
+          ],
+          "axis": "Piste",
+          "title": "Empreintes et obscurité",
+          "kind": "Observation",
+          "body": "Des empreintes reptiliennes suivent la trajectoire de la zone noire. D’autres bruits paraissent venir d’une autre direction.",
+          "asset": null
+        },
+        {
+          "id": "traque",
+          "stages": [
+            3,
+            4
+          ],
+          "axis": "Piste",
+          "title": "Des pas dans la forêt",
+          "kind": "Perception",
+          "body": "Les bruits se déplacent sur le côté du sentier. Ils semblent s’arrêter quand vous vous arrêtez. Aucune silhouette n’est visible avec certitude.",
+          "asset": null
+        },
+        {
+          "id": "zhar",
+          "stages": [
+            3,
+            4,
+            5
+          ],
+          "axis": "Rencontre",
+          "title": "Une forme reptilienne",
+          "kind": "Perception",
+          "body": "Une forme sombre aux écailles se déplace ; la lumière diminue autour d’elle alors que les flammes brûlent toujours.",
+          "asset": "zhar"
+        },
+        {
+          "id": "obstruction",
+          "stages": [
+            3,
+            4,
+            5
+          ],
+          "axis": "Piste",
+          "title": "La galerie obstruée",
+          "kind": "Lieu",
+          "body": "Des blocs encombrent la sortie vers les falaises. Une fissure reste accessible à une personne prudente ; le passage normal est condamné.",
+          "asset": "galerie"
+        },
+        {
+          "id": "outil",
+          "stages": [
+            3,
+            4
+          ],
+          "axis": "Piste",
+          "title": "L’outil d’Orin’Lox",
+          "kind": "Indice",
+          "body": "Un outil de l’alchimiste repose sur le passage. Il n’est ni détruit ni rongé ; sa présence indique qu’Orin’Lox est passé ici.",
+          "asset": null
+        },
+        {
+          "id": "carnet",
+          "stages": [
+            4,
+            5
+          ],
+          "axis": "Vestiges",
+          "title": "Le carnet d’Orin’Lox",
+          "kind": "Document",
+          "body": "« Deux anomalies, pas une. La lumière disparaît autour d’une présence mobile. Ailleurs, même éclairé, je ne peux plus faire confiance à ma direction. Le claquement revient à intervalles réguliers. »",
+          "asset": null
+        },
+        {
+          "id": "voile",
+          "stages": [
+            4,
+            5
+          ],
+          "axis": "Rencontre",
+          "title": "Une présence aux contours incertains",
+          "kind": "Perception",
+          "body": "Une présence difficile à fixer semble se tenir près des vestiges. Les directions et les sons deviennent incohérents à proximité.",
+          "asset": "voileur"
+        },
+        {
+          "id": "orin",
+          "stages": [
+            4,
+            5,
+            6
+          ],
+          "axis": "Commun",
+          "title": "Orin’Lox retrouvé",
+          "kind": "Observation",
+          "body": "Orin’Lox est vivant et conscient. Il tremble et ne parvient pas à décrire avec certitude ce qu’il a aperçu. Il peut marcher avec un appui.",
+          "asset": null
+        },
+        {
+          "id": "acces",
+          "stages": [
+            4,
+            5
+          ],
+          "axis": "Vestiges",
+          "title": "L’accès aux vestiges",
+          "kind": "Observation",
+          "body": "La roche cède la place à des plaques de métal, de vieux câbles et des conduits inconnus. Une faible lueur pulse derrière la paroi.",
+          "asset": null
+        },
+        {
+          "id": "laboratoire",
+          "stages": [
+            5
+          ],
+          "axis": "Vestiges",
+          "title": "La chambre ancienne",
+          "kind": "Lieu",
+          "body": "Une installation couverte de poussière et de racines fonctionne encore. Une faible lumière rouge pulse à intervalles réguliers. Sa fonction demeure inconnue.",
+          "asset": "m_ab0ed0ce2a414e9532f11867fd5d97a4"
+        },
+        {
+          "id": "presence",
+          "stages": [
+            5
+          ],
+          "axis": "Vestiges",
+          "title": "Derrière le dispositif",
+          "kind": "Perception",
+          "body": "Un mouvement indistinct semble passer dans l’interstice derrière l’installation. Lorsque vous fixez la zone, vous ne distinguez rien avec certitude.",
+          "asset": null
+        },
+        {
+          "id": "route",
+          "stages": [
+            4,
+            5,
+            6
+          ],
+          "axis": "Commun",
+          "title": "Une voie de retrait",
+          "kind": "Observation",
+          "body": "La trappe et la fissure permettent de regagner la surface. Dégager l’issue plus large permettrait à une présence encombrante de s’éloigner.",
+          "asset": null
+        },
+        {
+          "id": "option-skir",
+          "stages": [
+            3
+          ],
+          "axis": "Rencontre",
+          "title": "Un petit rongeur nocturne",
+          "kind": "Perception",
+          "body": "Une petite créature aux grands yeux noirs glisse sous un rebord et ressort plus loin.",
+          "asset": "skir"
+        },
+        {
+          "id": "option-kyrran",
+          "stages": [
+            2,
+            3
+          ],
+          "axis": "Rencontre",
+          "title": "Une silhouette à l’écoute",
+          "kind": "Perception",
+          "body": "Une silhouette humanoïde pâle tourne la tête vers le moindre bruit. Vous ne distinguez pas ses yeux.",
+          "asset": "kyrran"
+        },
+        {
+          "id": "option-tal",
+          "stages": [
+            4,
+            5
+          ],
+          "axis": "Rencontre",
+          "title": "Le gardien de la chambre",
+          "kind": "Perception",
+          "body": "Une silhouette bipède aux yeux scintillants observe les mouvements à l’entrée de la chambre.",
+          "asset": "tal"
+        },
+        {
+          "id": "prive-elya",
+          "stages": [
+            3,
+            4,
+            5
+          ],
+          "axis": "PRIVÉ — Elya’Venn",
+          "title": "Elya’Venn — La lumière impossible",
+          "kind": "Perception privée",
+          "body": "Dans la faible lumière encore présente, tu distingues le reflet d’une flamme dans le miroir. Une seconde lueur semble flotter juste derrière ton épaule. Quand tu tournes le miroir, elle a disparu. Tu ne peux pas établir ce qui l’a produite. Tu peux partager cette perception ou la garder pour toi.",
+          "asset": null
+        },
+        {
+          "id": "prive-daren",
+          "stages": [
+            3,
+            4,
+            5
+          ],
+          "axis": "PRIVÉ — Daren’Zaal",
+          "title": "Daren’Zaal — Le passage déformé",
+          "kind": "Perception privée",
+          "body": "L’arête d’un montant te paraît soudain se tordre sous un poids immense. Lorsque tu poses la main dessus, le matériau semble immobile. Ton don ne s’est pas activé tout seul. Tu ne sais pas si ce que tu as vu était réel. Libre à toi d’en parler.",
+          "asset": null
+        },
+        {
+          "id": "prive-neris",
+          "stages": [
+            3,
+            4,
+            5
+          ],
+          "axis": "PRIVÉ — Neris’Vaal",
+          "title": "Neris’Vaal — Quelqu’un derrière la voix",
+          "kind": "Perception privée",
+          "body": "Dans un court silence, tu crois entendre une voix murmurer : « Ne le réveille pas. » Le timbre te paraît douloureusement familier, sans que tu puisses l’attribuer à quelqu’un. Tu es éveillée ; ce n’est pas une preuve issue d’un rêve. Tu peux en parler ou garder cette impression.",
+          "asset": null
+        },
+        {
+          "id": "prive-soren",
+          "stages": [
+            3,
+            4,
+            5
+          ],
+          "axis": "PRIVÉ — Soren’Shan",
+          "title": "Soren’Shan — Une ombre de trop",
+          "kind": "Perception privée",
+          "body": "Au-delà d’une ombre, un contour reproduit presque ta position. Lorsque tu t’immobilises, il semble encore bouger une fraction de seconde. Un obstacle t’empêche de le distinguer. Tu ne sais pas si quelqu’un t’observe ni si ton invisibilité a été détectée. Tu peux prévenir les autres ou rester discret.",
+          "asset": null
+        },
+        {
+          "id": "prive-kael",
+          "stages": [
+            3,
+            4,
+            5
+          ],
+          "axis": "PRIVÉ — Kael’Ronn",
+          "title": "Kael’Ronn — Le pas supplémentaire",
+          "kind": "Perception privée",
+          "body": "Lorsque le groupe s’arrête, un frémissement persiste sous tes pieds. Il ressemble au rythme d’un pas, mais sa régularité te fait douter. Si tu écoutes le sol avec ton don, tu peux chercher à distinguer un mouvement proche d’une vibration du dispositif. Rien ne permet encore de trancher.",
+          "asset": null
+        },
+        {
+          "id": "contradiction-a",
+          "stages": [
+            4,
+            5
+          ],
+          "axis": "PRIVÉ — Contradictions",
+          "title": "Voile — Le passage à gauche",
+          "kind": "Perception privée",
+          "body": "Tu entends Orin’Lox appeler depuis le passage à gauche. Le ton paraît clair et urgent. Tu n’as pas vu l’origine du son. Tu es libre de le signaler, de vérifier ou de ne rien dire.",
+          "asset": null
+        },
+        {
+          "id": "contradiction-b",
+          "stages": [
+            4,
+            5
+          ],
+          "axis": "PRIVÉ — Contradictions",
+          "title": "Voile — Le passage à droite",
+          "kind": "Perception privée",
+          "body": "Tu entends Orin’Lox appeler depuis le passage à droite. Le ton paraît clair et urgent. Tu n’as pas vu l’origine du son. Tu es libre de le signaler, de vérifier ou de ne rien dire.",
+          "asset": null
+        },
+        {
+          "id": "confession",
+          "stages": [
+            2,
+            3
+          ],
+          "axis": "PRIVÉ — Confidence",
+          "title": "La confidence du chantier",
+          "kind": "Confidence privée",
+          "body": "Un aide du chantier te confie qu’il avait averti Elan’Ray d’un bruit étrange avant la veillée. Il craint d’être accusé de la mort du veilleur. Il te demande de ne pas répéter son nom. Tu décides librement de ce que tu fais de cette information.",
+          "asset": null
+        },
+        {
+          "id": "lumiere-retour",
+          "stages": [
+            7
+          ],
+          "axis": "Épilogue",
+          "title": "Les lanternes éclairent de nouveau",
+          "kind": "Épilogue",
+          "body": "Les flammes éclairent le sol. Les voix concordent avec les visages. Le village reprend son souffle.",
+          "asset": "flamme"
+        },
+        {
+          "id": "calme-fragile",
+          "stages": [
+            7
+          ],
+          "axis": "Épilogue",
+          "title": "Un calme fragile",
+          "kind": "Épilogue",
+          "body": "Les habitants se regroupent dans un endroit moins affecté. Une partie du danger persiste et le retour à Lum’inna n’est pas encore certain.",
+          "asset": null
+        },
+        {
+          "id": "signal-final",
+          "stages": [
+            7
+          ],
+          "axis": "Épilogue",
+          "title": "Les autres points",
+          "kind": "Document",
+          "body": "Un dispositif affiche un tracé et des points lumineux. Un motif évoque celui du plan de Lum’inna. Des dizaines de points apparaissent ailleurs. Aucune indication ne permet de savoir ce qu’ils représentent.",
+          "asset": "m_16d38fdb16d08f220825f63e61f4381d"
+        }
+      ],
+      "axes": [
+        {
+          "title": "Fil indispensable – lueur et perceptions",
+          "body": "Deux phénomènes ne possèdent pas la même origine immédiate : les flammes restent allumées, tandis que les témoins se contredisent même en pleine lumière. Ne pas déduire une nouvelle capacité du Zhar’ven. Indices accessibles par observation, carnet et repères matériels, aucun test obligatoire.",
+          "clues": "flamme, temoins, empreintes, carnet"
+        },
+        {
+          "title": "Fil indispensable – secourir Orin’Lox",
+          "body": "Elan’Ray et Nara’Bel savent qu’il est retourné à la tour. Le plan et son outil guident vers la galerie. Une alcôve abrite l’inventeur conscient. Les joueurs choisissent la voie de sortie et la manière de le rassurer ; la fuite est valable.",
+          "clues": "orin-absent, cristal, plan, outil, orin, route"
+        },
+        {
+          "title": "Fil de mystère – EcoEvolve",
+          "body": "Les motifs du plan ressemblent aux traces du dispositif, dont l’activité demeure inexplicable. Une forme est entrevue, les points se multiplient. Aucun lien causal ni réseau n’est confirmé. Si le groupe évite les vestiges, la trace de Nara’Bel fournit une coda sans obliger à entrer.",
+          "clues": "acces, laboratoire, presence, signal-final"
+        },
+        {
+          "title": "Mode d’emploi des cartes privées",
+          "body": "Sélectionner manuellement un destinataire unique (jamais Tous). Les visions ne constituent pas une modification du don ni une vérité certaine. En privilégier une par PJ, plus un duo de perceptions opposées s’il reste du temps. L’envoi peut être omis sans empêcher la résolution. Un joueur décide librement de garder, partager ou vérifier une information.",
+          "clues": "prive-elya, prive-daren, prive-neris, prive-soren, prive-kael, contradiction-a, contradiction-b, confession"
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Elan’Ray",
+          "role": "Chef de Lum’inna, gardien de la lumière",
+          "line": "« Nous en reparlerons demain. »",
+          "info": "Veut protéger la communauté. A retardé l’annonce des premiers signes par peur de la panique. Connaît Nara’Bel, mais le voile peut lui faire percevoir un visage étranger. À 45 min admet sa décision et organise la protection du village. Ne pas faire de lui le responsable certain du décès."
+        },
+        {
+          "name": "Nara’Bel",
+          "role": "Érudite, gardienne des cristaux de savoir",
+          "line": "« Ne faites pas confiance à un seul témoignage. »",
+          "info": "Inquiète depuis les préparatifs. Possède la trace de la trappe et une impression fragmentaire du premier essai. Remet le cristal avant 50 min. Peut aider à introduire la dernière image si les PJ n’ont pas visité la chambre."
+        },
+        {
+          "name": "Lira’Nel",
+          "role": "Responsable des archives",
+          "line": "« La galerie rejoint les falaises… mais elle a été condamnée. »",
+          "info": "Possède le plan. Le veilleur n’était pas rentré. Donne le trajet par la tour ou la lisière et le signe de reconnaissance sans jet."
+        },
+        {
+          "name": "Orin’Lox",
+          "role": "Alchimiste et inventeur de Lum’inna",
+          "line": "« Ne me faites pas repasser devant cette chose. »",
+          "info": "36 ans. Vivant et conscient dans une alcôve, profondément traumatisé. A découvert les deux phénomènes et vu l’installation active. Peut marcher avec soutien. Ne possède aucune explication définitive, n’est pas une imitation, et son angoisse ne prouve pas une possession."
+        },
+        {
+          "name": "Le veilleur de la lisière",
+          "role": "Adulte de Lum’inna (nouveau PNJ ponctuel)",
+          "line": "",
+          "info": "Retrouvé mort durant la veillée. Le corps est réel. Sa mort n’est pas expliquée. Aucun nom ni nouvelle parenté canonique ne sont fixés."
+        },
+        {
+          "name": "Un aide de chantier",
+          "role": "Témoin ponctuel, sans identité canonique",
+          "line": "« Je les avais avertis. Je vous jure que je n’ai rien fait. »",
+          "info": "Accusé à tort ou sans preuve, sait que des bruits précédaient la veillée. Peut confier cette information à un PJ. Il n’est pas établi comme responsable."
+        }
+      ],
+      "creatures": [
+        {
+          "name": "Zhar’ven",
+          "kind": "Éclipsodus · neutre",
+          "description": "Reptile sombre qui absorbe la lumière. Effrayé, bloqué ; peut mordre s’il est acculé.",
+          "help": "Laisser une issue, reculer, détourner son attention.",
+          "risk": "Morsure ou choc possibles si l’on accule le prédateur ; confrontation narrative, jet si incertitude et danger."
+        },
+        {
+          "name": "Vharel’kin",
+          "kind": "Voileur · neutre",
+          "description": "Perturbe les sensations : faux visages, directions, sons. Pas de perte de mémoire.",
+          "help": "Repères matériels, calme, contourner sa zone ou lui laisser une voie de retrait.",
+          "risk": "Perceptions trompeuses à proximité, mais aucun contrôle des actions ou souvenirs. Les visions personnalisées ne changent pas les règles."
+        },
+        {
+          "name": "Skir’nim",
+          "kind": "Obscuritus · facultatif",
+          "description": "Petit rongeur nocturne aux grands yeux noirs.",
+          "help": "Observer ses déplacements, nourriture, suivre son passage.",
+          "risk": "Coincé, il mord, griffe ou s’enfuit bruyamment."
+        },
+        {
+          "name": "Kyrran’voss",
+          "kind": "Vigilorm · facultatif",
+          "description": "Humanoïde pâle aux yeux apparemment absents, très sensible aux sons.",
+          "help": "À distance et dans le calme, ses réactions indiquent un bruit derrière une cloison.",
+          "risk": "Un cri ou une approche agressive provoque une alerte."
+        },
+        {
+          "name": "Tal’Kaar",
+          "kind": "Vigicripte · facultatif",
+          "description": "Gardien bipède aux yeux scintillants de l’ancienne chambre.",
+          "help": "Peut tolérer un passage ou actionner un dispositif de sécurité.",
+          "risk": "Peut bloquer un accès ou activer des défenses. Aucune coopération obligatoire."
+        }
+      ],
+      "endings": [
+        {
+          "title": "Secourir et libérer",
+          "body": "Récupérer Orin’Lox, dégager l’issue pour les créatures, éviter de les acculer et sécuriser les accès. Si Zhar’ven et Vharel’kin s’éloignent, les deux perturbations diminuent. Le dispositif et le sens des points demeurent inconnus.",
+          "clues": "route, lumiere-retour, signal-final"
+        },
+        {
+          "title": "Secourir et isoler",
+          "body": "Extraire Orin’Lox, isoler la zone ou éloigner les habitants. La sécurité est provisoire ; un phénomène peut persister. Ne pas déclarer la situation réglée si les créatures restent proches.",
+          "clues": "route, calme-fragile, signal-final"
+        },
+        {
+          "title": "Retrait et protection",
+          "body": "Si les PJ privilégient la protection du groupe ou des habitants, ils obtiennent les résultats réels de leur plan. Orin’Lox peut rester introuvable ou bloqué. La mise en sûreté n’est pas un échec automatique ; Nara’Bel conserve la trace initiale pour la coda.",
+          "clues": "calme-fragile, cristal, signal-final"
+        },
+        {
+          "title": "Confrontation ou autre solution",
+          "body": "Résoudre par la mécanique générale et les conséquences de la fiction ; aucun affrontement obligatoire. Le dispositif n’a pas de faiblesse définie ni de contrôle connu. Si les PJ l’isolent ou interrompent un signal, ne pas affirmer qu’ils ont supprimé toutes les causes.",
+          "clues": "calme-fragile ou lumiere-retour, signal-final"
+        }
+      ]
+    }
+  }
+}
