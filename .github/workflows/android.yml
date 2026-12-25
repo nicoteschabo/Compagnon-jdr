@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/android.yml'
+      - 'compagnon-jdr-source-0.3.zip'
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,13 +16,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
-      - name: Compiler
+      - name: Compiler et tester
         run: |
-          unzip -q compagnon-jdr-source-0.2.zip -d source
+          unzip -q compagnon-jdr-source-0.3.zip -d source
           cd source
-          bash android/build-official.sh "$GITHUB_WORKSPACE/Compagnon-JDR-beta-0.2.apk"
+          bash android/build-official.sh "$GITHUB_WORKSPACE/Compagnon-JDR-beta-0.3.apk"
       - uses: actions/upload-artifact@v4
         with:
-          name: Compagnon-JDR-beta-0.2
-          path: Compagnon-JDR-beta-0.2.apk
+          name: Compagnon-JDR-beta-0.3
+          path: Compagnon-JDR-beta-0.3.apk
           retention-days: 7
