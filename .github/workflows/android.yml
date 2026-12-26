@@ -3,7 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/android.yml'
-      - 'compagnon-jdr-source-0.5.zip'
+      - 'compagnon-jdr-source-0.6.zip'
       - 'starter-horreur/**'
       - 'starter-v5/**'
   workflow_dispatch:
@@ -20,14 +20,14 @@ jobs:
           node-version: "24"
       - name: Compiler et tester
         run: |
-          unzip -q compagnon-jdr-source-0.5.zip -d source
+          unzip -q compagnon-jdr-source-0.6.zip -d source
           mkdir -p source/android/starter
           cp -R starter-horreur/media source/android/starter/media
           cp starter-v5/scenario.json source/android/starter/scenario.json
           cd source
-          bash android/build-official.sh "$GITHUB_WORKSPACE/Compagnon-JDR-beta-0.5.apk"
+          bash android/build-official.sh "$GITHUB_WORKSPACE/Compagnon-JDR-beta-0.6.apk"
       - uses: actions/upload-artifact@v4
         with:
-          name: Compagnon-JDR-beta-0.5
-          path: Compagnon-JDR-beta-0.5.apk
+          name: Compagnon-JDR-beta-0.6
+          path: Compagnon-JDR-beta-0.6.apk
           retention-days: 7
